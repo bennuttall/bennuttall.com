@@ -1,13 +1,12 @@
 - I grew up in Sheffield and live in Manchester  
 - I studied BSc Mathematics & Computing at [Manchester Metropolitan University](http://www.mmu.ac.uk/)  
 - I currently work at the [BBC](https://www.bbc.co.uk/) as software engineer in the iPlayer
-recommendations team, and previously for [BBC News Labs](https://www.bbc.co.uk/rdnewslabs/) in
-[BBC R&D](https://www.bbc.co.uk/rd)  
+recommendations team, and previously for BBC News Labs in [BBC R&D](https://www.bbc.co.uk/rd)
 - I previously worked as Community Manager at the [Raspberry Pi Foundation](https://www.raspberrypi.org/)  
 - I created and maintain open source [projects](https://bennuttall.com/projects/) such as
 [gpiozero](https://gpiozero.readthedocs.io/), [piwheels](https://www.piwheels.org/),
 [pyjokes](https://pyjok.es/), [mosromgr](https://www.bbc.co.uk/opensource/projects/mosromgr) and
-[hostedpi](https://hostedpi.readthedocs.io/)  
+[hostedpi](https://hostedpi.readthedocs.io/)
 - In 2018 I was awarded the [John Pinner Award](http://uk.python.org/john-pinner-award/) for
 services to the Python community  
 - I also previously worked as a web & software developer at [Magma Digital](http://www.magmadigital.co.uk/),
@@ -39,4 +38,4 @@ services to the Python community
 - raspberrypi.com: [raspberrypi.com/news/author/bennuttall/](https://www.raspberrypi.com/news/author/bennuttall/)
 - raspberrypi.org: [raspberrypi.org/blog/author/bennuttall/](https://www.raspberrypi.org/blog/author/bennuttall/)
 - Opensource.com: [opensource.com/users/bennuttall](https://opensource.com/users/bennuttall)
-- BBC News Labs: [bbc.co.uk/rdnewslabs/author/?id=author-ben-nuttall020823161834](https://www.bbc.co.uk/rdnewslabs/author/?id=author-ben-nuttall020823161834)
+- BBC R&D: [https://www.bbc.co.uk/rd/author/?id=author-ben-nuttall020823161834](https://www.bbc.co.uk/rd/author/?id=author-ben-nuttall020823161834)

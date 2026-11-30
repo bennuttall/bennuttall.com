@@ -35,7 +35,7 @@ in my former team at BBC News Labs.
 - [PyPI](https://pypi.org/project/mosromgr)
 - [ReadTheDocs](https://mosromgr.readthedocs.io)
 - [BBC Open Source](https://www.bbc.co.uk/opensource/projects/project/mosromgr)
-- [BBC News Labs](https://www.bbc.co.uk/rdnewslabs/projects/mosromgr)
+- [BBC News Labs](https://www.bbc.co.uk/rd/articles/mosromgr)
 
 ## pyjokes
 

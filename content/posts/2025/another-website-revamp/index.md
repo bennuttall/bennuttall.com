@@ -113,6 +113,6 @@ posted about [the death of Ronnie Corbett](/blog/2016/03/fork-handles/) in 2016,
 I was a student in Manchester when Media City was being built, and the BBC were beginning to set up
 a new base there. I loved the idea of getting a job there once I finished university. I didn't see
 anything relevant at the time and for some reason I hadn't been looking at graduate schemes. It
-wasn't until I happened to spot a vacancy in [BBC News Labs](https://www.bbc.co.uk/rdnewslabs) in
-2019 that I finally put in an application, and started in January 2020, initially in London. Later I
-relocated back to Manchester and ended up with Media City as my base. So I got there eventually!
+wasn't until I happened to spot a vacancy in [BBC News Labs](https://www.bbc.co.uk/rd) in 2019 that
+I finally put in an application, and started in January 2020, initially in London. Later I relocated
+back to Manchester and ended up with Media City as my base. So I got there eventually!

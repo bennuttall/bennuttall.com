@@ -25,4 +25,4 @@ released it under an open source licence.
 - The project is available from the [Python Package Index](https://pypi.org/project/mosromgr/)
 
 Read more at [bbc.co.uk/opensource](https://www.bbc.co.uk/opensource/projects/project/mosromgr) and
-[bbc.co.uk/rdnewslabs](https://www.bbc.co.uk/rdnewslabs/projects/mosromgr)
+[bbc.co.uk/rd](https://www.bbc.co.uk/rd/articles/mosromgr)
