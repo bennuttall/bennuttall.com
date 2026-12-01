@@ -8,6 +8,7 @@ packages from PyPI.
 - [GitHub](https://github.com/gpiozero/gpiozero)
 - [PyPI](https://pypi.org/project/gpiozero)
 - [ReadTheDocs](https://gpiozero.readthedocs.io/)
+- [Blog tag](/blog/tags/gpiozero/)
 
 ## piwheels
 
@@ -44,6 +45,7 @@ in the top 1% downloaded packages from PyPI.
 
 - [GitHub](https://github.com/pyjokes/pyjokes)
 - [PyPI](https://pypi.org/project/pyjokes)
+- [Website](https://pyjok.es)
 
 ## beemo
 
@@ -52,6 +54,7 @@ Beemo is a Python based static site generator, and it powers this website!
 - [GitHub](https://github.com/bennuttall/beemo)
 - [PyPI](https://pypi.org/project/beemo)
 - [ReadTheDocs](https://beemo.readthedocs.io)
+- [Blog tag](/blog/tags/beemo/)
 
 ## fsm-97-data
 
@@ -68,6 +71,7 @@ greatgramps is a family tree static site generator for GRAMPS databases.
 - [GitHub](https://github.com/bennuttall/greatgramps)
 - [ReadTheDocs](https://greatgramps.readthedocs.io)
 - [Demo](https://gramps.bennuttall.com/I0000/people/I0000/)
+- [Blog post](/blog/2026/06/greatgramps/)
 
 ## gpiozero flow
 
@@ -75,6 +79,8 @@ Flow is a visual, node-based interface for gpiozero devices.
 
 - [Flow](https://flow.bennuttall.com)
 - [GitHub](https://github.com/gpiozero/flow)
+- [PyPI](https://pypi.org/project/gpiozero-flow)
+- [Blog post](/blog/2026/07/gpiozero-flow/)
 
 ## More
 
