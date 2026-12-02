@@ -65,7 +65,7 @@ fsm-97-data is a project for extracting data from FIFA Soccer Manager 1997 game 
 
 ## greatgramps
 
-greatgramps is a family tree static site generator for GRAMPS databases.
+greatgramps is a static site generator for Gramps family trees.
 
 - [PyPI](https://pypi.org/project/greatgramps)
 - [GitHub](https://github.com/bennuttall/greatgramps)
